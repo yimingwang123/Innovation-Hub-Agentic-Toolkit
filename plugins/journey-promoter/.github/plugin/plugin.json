@@ -1,0 +1,13 @@
+{
+  "name": "journey-promoter",
+  "description": "Promote single engagements to multi-session customer journeys with session tracking and metadata migration.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Innovation Hub SEs"
+  },
+  "repository": "https://github.com/rross_microsoft/Innovation-Hub-Agentic-Toolkit",
+  "license": "MIT",
+  "keywords": ["journey", "engagement", "sessions"],
+  "skills": ["skills"],
+  "mcpServers": ".mcp.json"
+}

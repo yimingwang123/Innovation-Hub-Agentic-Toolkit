@@ -1,0 +1,12 @@
+{
+  "name": "engagement-initiator",
+  "description": "Create customer engagement folders with task timelines, metadata, and Planner-ready CSV files.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Innovation Hub SEs"
+  },
+  "repository": "https://github.com/rross_microsoft/Innovation-Hub-Agentic-Toolkit",
+  "license": "MIT",
+  "keywords": ["engagement", "onedrive", "planner", "tasks"],
+  "skills": ["skills"]
+}

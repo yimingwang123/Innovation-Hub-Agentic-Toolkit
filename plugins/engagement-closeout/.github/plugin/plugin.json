@@ -1,0 +1,13 @@
+{
+  "name": "engagement-closeout",
+  "description": "Generate CE Hub closeout summaries from meeting transcripts. Creates structured PLAN and DEBRIEF sections for manager review.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Innovation Hub SEs"
+  },
+  "repository": "https://github.com/rross_microsoft/Innovation-Hub-Agentic-Toolkit",
+  "license": "MIT",
+  "keywords": ["closeout", "debrief", "ce-hub", "engagement"],
+  "skills": ["skills"],
+  "mcpServers": ".mcp.json"
+}

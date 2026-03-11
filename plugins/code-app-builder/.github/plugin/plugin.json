@@ -1,0 +1,12 @@
+{
+  "name": "code-app-builder",
+  "description": "Scaffold Power Apps Code Apps with React 19, Vite 6, and TypeScript. Creates complete project structure with mock Dataverse services.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Innovation Hub SEs"
+  },
+  "repository": "https://github.com/rross_microsoft/Innovation-Hub-Agentic-Toolkit",
+  "license": "MIT",
+  "keywords": ["power-apps", "code-app", "react", "vite", "dataverse"],
+  "skills": ["skills"]
+}
